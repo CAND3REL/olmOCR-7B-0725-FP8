@@ -13,7 +13,7 @@ library_name: transformers
 
 # olmOCR-7B-0725-FP8
 
-Quantized to FP8 Version, using llmcompressor.
+Quantized to FP8 Version of [olmOCR-7B-0725](https://huggingface.co/allenai/olmOCR-7B-0725), using llmcompressor.
 
 This is a release of the olmOCR model that's fine tuned from Qwen2.5-VL-7B-Instruct using the 
 [olmOCR-mix-0225](https://huggingface.co/datasets/allenai/olmOCR-mix-0225) dataset.
@@ -30,7 +30,7 @@ at scale.
 
 ## Usage
 
-This model expects as input a single document image, rendered such that the longest dimension is 1024 pixels.
+This model expects as input a single document image, rendered such that the longest dimension is 1288 pixels.
 
 The prompt must then contain the additional metadata from the document, and the easiest way to generate this
 is to use the methods provided by the [olmOCR toolkit](https://github.com/allenai/olmocr).
